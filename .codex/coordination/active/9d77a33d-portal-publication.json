@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "thread_id": "9d77a33d-portal-publication",
+  "title": "BES Portal GitHub Publication Coordinator",
+  "bounded_goal": "Mantener el portal BES publicable en GitHub y coordinar la transferencia al repositorio público bl-blos-enterprise-system cuando la GitHub App quede instalada con escritura.",
+  "paths": [
+    "index.html",
+    "blos-enterprise-system-access-portal/index.html",
+    ".github/workflows/pages.yml",
+    ".nojekyll",
+    ".codex/coordination/project.yaml"
+  ],
+  "exclusive_actions": [
+    "goal-coordination",
+    "github-pages-publication"
+  ],
+  "dependencies": [
+    {
+      "type": "github_app_installation",
+      "status": "blocked",
+      "target_account": "bl-blos-enterprise-system",
+      "target_repositories": [
+        "bl-blos-enterprise-system/blos-enterprise-system-access-portal",
+        "bl-blos-enterprise-system/bl-blos-enterprise-system.github.io"
+      ],
+      "required_permission": "Contents read/write"
+    }
+  ],
+  "status": "blocked_external_authorization",
+  "created_at": "2026-08-01T00:58:00-06:00",
+  "updated_at": "2026-08-01T00:58:00-06:00",
+  "revision": 1
+}
