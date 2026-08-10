@@ -1,0 +1,15 @@
+schema: 2
+coordination_enabled: true
+project: BES Access Portal
+primary_branch: bes-access-portal
+primary_goal: Publicar Biblioteca Documental BES en GitHub Pages y preparar transferencia al dominio público bl-blos-enterprise-system.
+repo_operable: https-bes-access-portal-com/bes-access-portal
+repo_objetivo_bloqueado: bl-blos-enterprise-system/blos-enterprise-system-access-portal
+url_objetivo: https://bl-blos-enterprise-system.github.io/blos-enterprise-system-access-portal/
+coordinator_owner: ChatGPT Codex Coordinator
+status: active
+created_at: 2026-08-01T00:58:00-06:00
+notes:
+  - La instalación activa de GitHub App solo aparece en https-bes-access-portal-com.
+  - El repo objetivo bl-blos-enterprise-system devuelve 403 en escritura Contents API.
+  - Mantener este repo como staging/publicación operable hasta instalar la App en bl-blos-enterprise-system.
